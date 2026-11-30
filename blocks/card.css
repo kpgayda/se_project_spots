@@ -4,7 +4,7 @@
 
 .card__image {
   width: 100%;
-  height: auto;
+  height: 413px;
   object-fit: cover;
   border-radius: 8px;
   object-fit: cover;
@@ -19,6 +19,9 @@
 }
 
 .card__title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
   font-family: "Poppins";
   font-weight: 500;
   font-style: normal;
