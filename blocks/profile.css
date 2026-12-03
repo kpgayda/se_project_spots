@@ -44,7 +44,7 @@
   background-color: #212121;
   color: #fcf5e5;
   padding: 0; /*properly alligns content in new post button*/
-  cursor: pointer;
+  cursor: pointer; /*Makes a pointer appear when you hover over the add button*/
   font-size: 16px;
   font-weight: 500;
   line-height: 1;
@@ -66,6 +66,11 @@
   font-size: 16px;
   line-height: 100%;
   letter-spacing: 0;
+  cursor: pointer; /*Makes a pointer appear when you hover over the edit button*/
+}
+
+.profile__edit-btn:hover {
+  opacity: 80%;
 }
 
 @media screen and (max-width: 627px) {
@@ -98,5 +103,6 @@
 
   .profile__add-btn {
     margin: 0;
+    align-self: center; /*Ensures the add button will be centered on small devices*/
   }
 }
