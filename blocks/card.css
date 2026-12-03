@@ -37,10 +37,19 @@
 }
 
 .card__like-btn:hover {
+  cursor: pointer; /*Improves the visuals feedback letting us know that it is clickable*/
   opacity: 100%;
 }
 
 @media screen and (max-width: 627px) {
+  .card__title {
+    font-size: 16px;
+  }
+
+  .card__like-btn {
+    background-size: 18px;
+  }
+
   .card__image {
     height: 288px;
     width: 288px;

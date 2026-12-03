@@ -27,6 +27,7 @@
 }
 
 .profile__description {
+  opacity: 0.7;
   margin: 0;
 }
 
@@ -67,10 +68,11 @@
   line-height: 100%;
   letter-spacing: 0;
   cursor: pointer; /*Makes a pointer appear when you hover over the edit button*/
+  opacity: 0.7;
 }
 
 .profile__edit-btn:hover {
-  opacity: 80%;
+  opacity: 100%;
 }
 
 @media screen and (max-width: 627px) {
@@ -102,6 +104,7 @@
   }
 
   .profile__add-btn {
+    width: 100%; /*Ensures the add btn will stretch the width of the screen*/
     margin: 0;
     align-self: center; /*Ensures the add button will be centered on small devices*/
   }
