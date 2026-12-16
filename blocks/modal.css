@@ -1,0 +1,49 @@
+.modal__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 630px;
+}
+
+.modal__close-button {
+  width: 40px;
+  height: 40px;
+}
+
+.modal__form {
+  width: 630px;
+  height: 272px;
+  gap: 32px;
+}
+
+.modal__form-label {
+  width: 92px;
+  height: 18px;
+  font: "Poppins";
+  font-weight: 500;
+  font-style: medium;
+  font-size: 16px;
+  letter-spacing: 0%;
+  margin: 0;
+}
+
+.modal__form-input {
+  width: 630px;
+  height: 52px;
+  border: 1px #212121 solid;
+  border-radius: 8px;
+  padding: 16px 12px;
+  gap: 10px;
+  margin: 0;
+}
+
+.modal__form-button {
+  width: 156px;
+  height: 52px;
+  border-radius: 8px;
+  padding: 18px 32px;
+  background-color: #212121;
+  color: #fcf5e5;
+  gap: 8px;
+  margin: 0;
+}
