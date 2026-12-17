@@ -1,3 +1,24 @@
+.modal {
+  visibility: hidden;
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: #212121;
+  opacity: 0.4;
+}
+
+.modal_is-opened {
+  visibility: visible;
+}
+
+.modal__container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
 .modal__row {
   display: flex;
   justify-content: space-between;
